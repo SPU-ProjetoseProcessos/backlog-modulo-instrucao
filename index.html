@@ -96,7 +96,7 @@
   <header>
     <h1>Backlog do Módulo de Instrução</h1>
     <p class="intro">Demandas levantadas por Juarez que ainda não entraram em nenhuma história de usuário. Lista viva: ele dita, eu anoto. Cada item traz a demanda como foi formulada, o que já se sabe a respeito e o que precisa ser decidido. <strong>Aberto</strong> é o que ainda não foi discutido com a equipe; <strong>adiado</strong> é o que já foi levantado e empurrado para depois — a data diz quando surgiu.</p>
-    <p class="meta">CGGES · Escritório de Processos · atualizado em 17/11/2026 · 11 itens</p>
+    <p class="meta">CGGES · Escritório de Processos · atualizado em 10/12/2026 · 12 itens</p>
   </header>
 
   <article class="item">
@@ -256,27 +256,55 @@
   <article class="item">
     <div class="item-head">
       <span class="num">ITEM 07</span>
-      <h2>Painel de atribuição de processos por técnico</h2>
+      <h2>Ferramenta de distribuição de processos</h2>
     </div>
 
     <div class="bloco">
       <span class="rot">A demanda</span>
-      <p class="demanda">Dar à coordenação-geral uma visão de quem está com cada processo e de quanto volume cada técnico acumula.</p>
+      <p class="demanda">Não é um painel de consulta: é uma ferramenta em que a chefia <strong>distribui</strong> os processos. Exige um perfil novo — quem pode atribuir —, atribuição em cada uma das duas etapas que têm dono, e provavelmente prazo. Junto dela, um <strong>painel fechado</strong> do trabalho: quem está com quanto, e quanto tempo cada técnico leva.</p>
     </div>
 
     <div class="bloco">
       <span class="rot">O que já se sabe</span>
       <p class="contexto">Pedido por você em 28/08/2026: “quando chega aqui, acumula muito processo por servidor… às vezes tem cara com uns trinta ao mesmo tempo”. Hoje esse controle é feito por aplicativos avulsos, para o Thiago e para o Lúcio.</p>
       <p class="contexto">A equipe anotou e respondeu que ficaria <strong>no radar</strong>, fora do escopo inicial. É a razão de não haver responsável nem atribuição na grade de requerimentos.</p>
-      <p class="contexto">Sem isso, a fila é aberta dentro da UF e o único mecanismo de trabalho é a consulta diária.</p>
+      <p class="contexto"><strong>Reformulado por você em 10/12/2026:</strong> o item estava descrito como painel de atribuição, e não é isso. É ferramenta de distribuição, com perfil próprio de quem distribui, atribuição na destinação e depois na caracterização, e prazo a definir.</p>
+      <p class="contexto">Sem isso, a fila é aberta dentro da UF e o único mecanismo de trabalho é a consulta diária. A validação das histórias já registrou a consequência (P16): <strong>dois analistas do mesmo perfil e da mesma UF podem abrir a mesma etapa ao mesmo tempo</strong>, sem bloqueio, aviso ou regra de qual gravação prevalece. A distribuição resolve isso de lado.</p>
+      <p class="contexto"><strong>O dado de tempo por técnico ainda não existe, e a distribuição é que o cria.</strong> Hoje o relatório registra quem <em>concluiu</em> cada etapa, com data e hora — mas não quando aquela etapa começou a ser daquela pessoa. Sem marco inicial não há como dizer quanto um técnico demora. A atribuição é esse marco.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">O desenho a trabalhar</span>
+      <p class="contexto"><strong>O perfil de quem distribui.</strong> Seria o quinto, ao lado de Analista de Destinação, Analista de Caracterização, Editor Nacional e Consulta. Provavelmente por UF, como os analistas. A definir se é um perfil que se acumula com o de analista, e como fica na unidade central.</p>
+      <p class="contexto"><strong>Distribuir duas vezes no mesmo requerimento.</strong> A destinação executa as etapas 2 e 4; a caracterização executa a 3. São dois donos em momentos diferentes, e quem distribui cada um pode não ser a mesma chefia. Três perguntas saem daí: a etapa 4 volta para o técnico que fez a 2 ou é redistribuída? Quando a caracterização devolve por pendência, o requerimento volta para quem o tinha ou para a fila? E a distribuição da etapa 3 acontece quando a etapa 2 é concluída, ou a chefia da caracterização só vê o que já está na fila dela?</p>
+      <p class="contexto"><strong>Prazo.</strong> A definir se existe, e se vem de prazo padrão por tipo de serviço com possibilidade de alterar no caso concreto. Prazo sem alerta não muda comportamento, e aqui esbarra num traço do módulo: <strong>o modelo é de consulta, não de notificação</strong> — ninguém é avisado de nada. Distribuição sem aviso perde metade do valor.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">O que costuma ajudar a chefia numa ferramenta dessas</span>
+      <p class="contexto">Levantado para discussão, não decidido:</p>
+      <p class="contexto"><strong>Ver a carga antes de atribuir.</strong> É o recurso que mais ajuda: na hora de distribuir, mostrar quantos processos cada técnico já tem em aberto. Distribuir sem isso é distribuir no escuro, e foi exatamente a queixa de 28/08.</p>
+      <p class="contexto"><strong>Fila de não distribuídos, com tempo de espera.</strong> O que chegou e ainda não tem dono, e há quantos dias.</p>
+      <p class="contexto"><strong>Atribuir em lote e reatribuir.</strong> Selecionar vários de uma vez; e tirar de um técnico e passar a outro quando houver férias, licença ou saída, sem perder o histórico.</p>
+      <p class="contexto"><strong>Disponibilidade do técnico.</strong> Marcar quem está fora, para não receber processo.</p>
+      <p class="contexto"><strong>Rodízio automático com intervenção manual.</strong> Distribuição automática por ordem, que a chefia pode sobrepor. No serviço público o rodízio tem valor próprio, de impessoalidade — e nesse caso convém registrar o motivo quando a atribuição foge dele.</p>
+      <p class="contexto"><strong>Devolver à fila.</strong> O técnico que não pode atuar — impedimento, acúmulo, especialidade — devolve com motivo, em vez de o processo ficar parado com ele.</p>
+      <p class="contexto"><strong>Histórico de atribuição.</strong> Quem atribuiu, para quem, quando, e cada reatribuição. É o que sustenta qualquer conversa posterior sobre produtividade.</p>
+      <p class="contexto"><strong>O que está parado.</strong> Atribuído e não tocado há mais de X dias — diferente de “não distribuído”, e tão importante quanto.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">O painel fechado, do perfil de distribuição</span>
+      <p class="contexto">Processos por técnico, tempo médio por etapa e por pessoa, o que está parado, o que venceu o prazo. Visível só a quem distribui — é informação sobre o trabalho de pessoas identificadas, e isso pede acesso restrito e critério combinado com a chefia antes de existir.</p>
+      <p class="contexto">O <strong>painel aberto</strong>, de gestão estratégica das destinações, virou o <strong>item 12</strong>: é outro público, outro recorte e não depende deste item para existir.</p>
     </div>
 
     <div class="bloco">
       <span class="rot">Em aberto</span>
-      <p class="contexto">Se vira funcionalidade do módulo ou painel à parte; se há atribuição formal de processo a servidor ou apenas visualização.</p>
+      <p class="contexto">Se vira funcionalidade do módulo ou ferramenta à parte. Quem exerce o perfil de distribuição em cada superintendência. Se há prazo, e com que efeito. E se a distribuição alcança também a etapa 1 — hoje a situação “Aguardando instrução” não tem dono nem ação na grade.</p>
     </div>
 
-    <span class="chip">ADIADO · levantado em 28/08/2026</span>
+    <span class="chip">ADIADO · levantado em 28/08/2026 · reformulado em 10/12/2026</span>
   </article>
 
   <article class="item">
@@ -380,6 +408,38 @@
     </div>
 
     <span class="chip">ADIADO · levantado em 18/08/2026</span>
+  </article>
+
+  <article class="item">
+    <div class="item-head">
+      <span class="num">ITEM 12</span>
+      <h2>Painel estratégico das destinações</h2>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">A demanda</span>
+      <p class="demanda">Um painel aberto, que a superintendência abre e vê as destinações do ponto de vista de gestão: quantidades, tipos, valores e áreas. Não é sobre pessoas — é sobre o patrimônio que está sendo destinado.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">O que já se sabe</span>
+      <p class="contexto">Pedido por você em 10/12/2026, ao reformular o item 07. Os dois painéis nasceram na mesma conversa e foram separados de propósito: o fechado é sobre o trabalho e as pessoas, este é sobre o objeto.</p>
+      <p class="contexto"><strong>Os dados já existem e já estão fora do módulo.</strong> A base está replicada no Data Lake do Serpro, com defasagem de até um dia. Quantidade por situação, por tipo de serviço, por UF e por regime proposto sai de lá sem desenvolver nada no módulo.</p>
+      <p class="contexto"><strong>Área e valor saem da etapa 4</strong>, que já registra a área a destinar por imóvel e o valor da área, além de somar o total do requerimento.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">A ressalva que precisa ser dita antes</span>
+      <p class="contexto"><strong>O valor vai ter buraco.</strong> Para imóvel sem RIP não há avaliação: o campo de valor fica em branco e a instrução conclui assim mesmo. Um painel de valores construído sobre esse dado mostra menos do que existe, e sem indicar que está mostrando menos. Antes do painel, decidir o que fazer com o não informado — e se o valor passa a ser exigido.</p>
+      <p class="contexto">A área é mais confiável, mas depende de o analista marcar destinação total, que preenche a área automaticamente, ou de digitar a parcial.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">Em aberto</span>
+      <p class="contexto">Quem vê o quê: cada superintendência enxerga só a sua ou todas? O perfil Consulta alcança o painel? Se é painel dentro do módulo ou produto de Business Intelligence sobre o Data Lake — o que muda quem constrói e quem mantém. E se o recorte interessante é o requerimento em instrução ou a destinação concluída, que hoje vive no Módulo de Destinação, não neste.</p>
+    </div>
+
+    <span class="chip">ABERTO · levantado em 10/12/2026</span>
   </article>
 
   <footer>
