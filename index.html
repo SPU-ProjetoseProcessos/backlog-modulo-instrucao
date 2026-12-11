@@ -96,7 +96,7 @@
   <header>
     <h1>Backlog do Módulo de Instrução</h1>
     <p class="intro">Demandas levantadas por Juarez que ainda não entraram em nenhuma história de usuário. Lista viva: ele dita, eu anoto. Cada item traz a demanda como foi formulada, o que já se sabe a respeito e o que precisa ser decidido. <strong>Aberto</strong> é o que ainda não foi discutido com a equipe; <strong>adiado</strong> é o que já foi levantado e empurrado para depois — a data diz quando surgiu.</p>
-    <p class="meta">CGGES · Escritório de Processos · atualizado em 11/12/2026 · 12 itens</p>
+    <p class="meta">CGGES · Escritório de Processos · atualizado em 11/12/2026 · 14 itens</p>
   </header>
 
   <article class="item">
@@ -449,6 +449,65 @@
     </div>
 
     <span class="chip">ABERTO · levantado em 10/12/2026</span>
+  </article>
+
+  <article class="item">
+    <div class="item-head">
+      <span class="num">ITEM 13</span>
+      <h2>Devolver pendência ao requerente pelo módulo</h2>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">A demanda</span>
+      <p class="demanda">Pedir documento e informação complementar ao requerente <strong>de dentro do Módulo de Instrução</strong>, sem abrir o Portal de Serviços — e receber a resposta no mesmo lugar. Com a API pronta, <strong>já dá para testar</strong>.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">Atenção ao nome: hoje “pendência” é outra coisa no módulo</span>
+      <p class="contexto">O botão <strong>Reportar pendência</strong>, que existe nas etapas 3 e 4, é <strong>interno</strong>: devolve o requerimento de uma área para a outra — da caracterização para a destinação. Não fala com o requerente, e não sai do módulo.</p>
+      <p class="contexto">A pendência desta demanda é <strong>externa</strong>: vai ao cidadão e espera resposta dele. São dois mecanismos diferentes com a mesma palavra, e o módulo já tem um caso assim — “indicação do imóvel” significa uma coisa no Portal e outra aqui. Convém nomear antes de construir.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">O que já se sabe</span>
+      <p class="contexto">É a primeira das duas operações da <strong>PROP-D</strong>, decidida em 01/10/2026: solicitar complementação e encerrar o requerimento. Entrado o requerimento na instrução, a equipe não precisaria mais acessar o Portal; as respostas voltariam pela carga diária.</p>
+      <p class="contexto"><strong>A API já foi desenvolvida</strong> (informado por Juarez em 11/12/2026) e falta testar. Os testes que interessam a este item estão nos blocos <strong>B</strong> — abrir pendência, campos, prazo, se devolve identificador — e <strong>C</strong> — mandar arquivo, mandar mensagem sem pendência — do documento de testes da API.</p>
+      <p class="contexto"><strong>Hoje o caminho é outro:</strong> durante a transição, a complementação é tratada no SEI, pela ferramenta de envio de e-mail ao interessado, e a comunicação fica registrada no processo.</p>
+      <p class="contexto">A PROP-D ficou <strong>fora da Release 1</strong>, porque a possibilidade não havia sido considerada quando o escopo foi consolidado em 29/09/2026.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">Em aberto</span>
+      <p class="contexto">Se a resposta do requerente chega pela API ou continua vindo pela carga D-1, com a defasagem de um dia. Como se liga a resposta à pergunta quando há mais de uma pendência aberta — a PROP-D supõe que isso se faz a olho, e deixa de ser necessário se a API devolver identificador. E o nome que essa pendência externa vai ter, para não se confundir com a interna.</p>
+    </div>
+
+    <span class="chip">ABERTO · prioritário · levantado em 11/12/2026</span>
+  </article>
+
+  <article class="item">
+    <div class="item-head">
+      <span class="num">ITEM 14</span>
+      <h2>Comunicação com outros agentes, fora do SEI</h2>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">A demanda</span>
+      <p class="demanda">Uma forma de o módulo se comunicar com quem <strong>não é o requerente e não tem cadastro</strong> — prefeitura, corpo de bombeiros, Capitania dos Portos, Iphan, Fisco. Hoje isso se faz no SEI; em algum momento a ideia é abandoná-lo.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">O que já se sabe</span>
+      <p class="contexto">Levantado por Juarez em 11/12/2026, <strong>sem urgência, e com motivo</strong>: as consultas a órgãos externos <strong>não acontecem nas três etapas</strong> que o módulo cobre. Prefeitura, Capitania, Fisco e Iphan ficam <strong>depois da manifestação da CDE</strong>, por ofício no SEI, junto com a vistoria no local e a instrução completa. Enquanto o módulo parar na análise de viabilidade, a necessidade não chega.</p>
+      <p class="contexto"><strong>O que o SEI entrega hoje, e que é a régua:</strong> documento assinado, <strong>hash de identificação</strong> que permite a terceiro conferir a autenticidade, e envio por e-mail de dentro do próprio sistema, com o registro ficando no processo. Nas palavras dele: “ele assina, ele gera um hash de identificação, e depois você envia por e-mail por dentro do SEI também”.</p>
+      <p class="contexto">O difícil não é mandar o e-mail — é a <strong>assinatura e a verificação por quem recebe</strong>. Um ofício da União para uma prefeitura precisa ser conferível por ela.</p>
+    </div>
+
+    <div class="bloco">
+      <span class="rot">Em aberto</span>
+      <p class="contexto">Como o órgão externo <strong>responde</strong>, já que não tem login nem cadastro — é o mesmo problema que o acesso público do item 10 levanta, pelo outro lado. Se a resposta volta por e-mail, quem a junta ao processo. Se o documento é assinado pelo módulo, com que certificado e sob que fundamento. E se vale a pena construir isso, ou se a comunicação com órgão externo é justamente a parte que continua no SEI depois de todo o resto migrar.</p>
+    </div>
+
+    <span class="chip">ABERTO · levantado em 11/12/2026</span>
   </article>
 
   <footer>
